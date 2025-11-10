@@ -1,0 +1,7 @@
+{
+  "name": "MobilePosts",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
